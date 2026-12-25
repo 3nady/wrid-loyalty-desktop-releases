@@ -1,18 +1,18 @@
 {
   "app": "Wrid Loyalty Desktop",
-  "version": "1.0.0",
-  "download_url": "https://github.com/3nady/wrid-loyalty-desktop-releases/releases/download/v1.0.0/WridLoyalty-1.0.0-x64.msi",
-  "release_page": "https://github.com/3nady/wrid-loyalty-desktop-releases/releases/tag/v1.0.0",
-  "file_name": "WridLoyalty-1.0.0-x64.msi",
-  "size_bytes": 53317632,
-  "sha256": "72c5b2b1807d3a3aafafdc68d7f59cd25aaf112e1ba1cf4c6e218426f0009f68",
+  "version": "1.0.1",
+  "download_url": "https://github.com/3nady/wrid-loyalty-desktop-releases/releases/download/v1.0.1/WridLoyalty-1.0.1-x64.msi",
+  "release_page": "https://github.com/3nady/wrid-loyalty-desktop-releases/releases/tag/v1.0.1",
+  "file_name": "WridLoyalty-1.0.1-x64.msi",
+  "size_bytes": 56737792,
+  "sha256": "1c347674334cf0ed33bf11dc24e1953d0cf200a3bdf0b9c6d71a871230315183",
   "title": {
     "ar": "تثبيت ولاء وريد على جهاز Windows",
     "en": "Installing Wrid Loyalty on a Windows PC"
   },
   "subtitle": {
-    "ar": "الإصدار 1.0.0 · Windows 10 و 11",
-    "en": "Version 1.0.0 · Windows 10 and 11"
+    "ar": "الإصدار 1.0.1 · Windows 10 و 11",
+    "en": "Version 1.0.1 · Windows 10 and 11"
   },
   "default_language": "ar",
   "sections": [
@@ -55,22 +55,22 @@
       "blocks": [
         {
           "type": "paragraph",
-          "ar": "ملف التثبيت اسمه WridLoyalty-1.0.0-x64.msi (حوالي 50 ميجابايت). احصل عليه بإحدى الطريقتين:",
-          "en": "The installer is WridLoyalty-1.0.0-x64.msi (about 50 MB). Get it one of two ways:"
+          "ar": "ملف التثبيت اسمه WridLoyalty-1.0.1-x64.msi (حوالي 50 ميجابايت). احصل عليه بإحدى الطريقتين:",
+          "en": "The installer is WridLoyalty-1.0.1-x64.msi (about 50 MB). Get it one of two ways:"
         },
         {
           "type": "steps",
           "ar": [
-            "رابط مباشر (الأسهل): تنزيل WridLoyalty-1.0.0-x64.msi\nhttps://github.com/3nady/wrid-loyalty-desktop-releases/releases/download/v1.0.0/WridLoyalty-1.0.0-x64.msi\nالرابط عام ولا يحتاج تسجيل دخول. صفحة الإصدار: v1.0.0",
+            "رابط مباشر (الأسهل): تنزيل WridLoyalty-1.0.1-x64.msi\nhttps://github.com/3nady/wrid-loyalty-desktop-releases/releases/download/v1.0.1/WridLoyalty-1.0.1-x64.msi\nالرابط عام ولا يحتاج تسجيل دخول. صفحة الإصدار: v1.0.1",
             "نسخ مباشر: انسخ الملف بذاكرة USB من الجهاز الذي بُني عليه، من المجلد D:\\Wrid System\\WridPOS\\desktop\\artifacts\\."
           ],
           "en": [
-            "Direct link (easiest): Download WridLoyalty-1.0.0-x64.msi\nhttps://github.com/3nady/wrid-loyalty-desktop-releases/releases/download/v1.0.0/WridLoyalty-1.0.0-x64.msi\nThe link is public, no sign-in needed. Release page: v1.0.0",
+            "Direct link (easiest): Download WridLoyalty-1.0.1-x64.msi\nhttps://github.com/3nady/wrid-loyalty-desktop-releases/releases/download/v1.0.1/WridLoyalty-1.0.1-x64.msi\nThe link is public, no sign-in needed. Release page: v1.0.1",
             "Direct copy: copy the file on a USB stick from the PC it was built on, folder D:\\Wrid System\\WridPOS\\desktop\\artifacts\\."
           ],
           "links": [
-            "https://github.com/3nady/wrid-loyalty-desktop-releases/releases/download/v1.0.0/WridLoyalty-1.0.0-x64.msi",
-            "https://github.com/3nady/wrid-loyalty-desktop-releases/releases/tag/v1.0.0"
+            "https://github.com/3nady/wrid-loyalty-desktop-releases/releases/download/v1.0.1/WridLoyalty-1.0.1-x64.msi",
+            "https://github.com/3nady/wrid-loyalty-desktop-releases/releases/tag/v1.0.1"
           ]
         }
       ]
@@ -86,7 +86,7 @@
         {
           "type": "steps",
           "ar": [
-            "انقر نقراً مزدوجاً على WridLoyalty-1.0.0-x64.msi.",
+            "انقر نقراً مزدوجاً على WridLoyalty-1.0.1-x64.msi.",
             "إذا ظهرت نافذة «حمى Windows جهاز الكمبيوتر» (SmartScreen): اضغط «مزيد من المعلومات» ثم «تشغيل على أي حال». تظهر لأن الملف غير موقّع رقمياً بعد.",
             "في نافذة الترحيب اضغط Next. اترك مجلد التثبيت كما هو (C:\\Program Files\\Wrid Loyalty) واضغط Next.",
             "في صفحة «خيارات التثبيت» اختر: «إنشاء اختصار على سطح المكتب» (مفعّل افتراضياً) و«التشغيل تلقائياً مع بدء Windows» (غير مفعّل افتراضياً). اضغط Next ثم Install.",
@@ -94,7 +94,7 @@
             "عند الانتهاء اترك «تشغيل البرنامج الآن» مفعّلاً ليفتح البرنامج مباشرة، واضغط Finish. ستجد «ولاء وريد - Wrid Loyalty» في قائمة ابدأ، وعلى سطح المكتب إذا اخترت الاختصار."
           ],
           "en": [
-            "Double-click WridLoyalty-1.0.0-x64.msi.",
+            "Double-click WridLoyalty-1.0.1-x64.msi.",
             "If \"Windows protected your PC\" (SmartScreen) appears: click More info, then Run anyway. It shows because the file is not code-signed yet.",
             "On the welcome page click Next. Keep the install folder (C:\\Program Files\\Wrid Loyalty) and click Next.",
             "On the Install options page choose \"Create a desktop shortcut\" (on by default) and \"Start with Windows\" (off by default). Click Next, then Install.",
@@ -124,7 +124,7 @@
         },
         {
           "type": "code",
-          "text": "msiexec /i WridLoyalty-1.0.0-x64.msi /qn"
+          "text": "msiexec /i WridLoyalty-1.0.1-x64.msi /qn"
         },
         {
           "type": "paragraph",
@@ -133,7 +133,7 @@
         },
         {
           "type": "code",
-          "text": "msiexec /i WridLoyalty-1.0.0-x64.msi /qn DESKTOP_SHORTCUT=0 START_WITH_WINDOWS=1"
+          "text": "msiexec /i WridLoyalty-1.0.1-x64.msi /qn DESKTOP_SHORTCUT=0 START_WITH_WINDOWS=1"
         }
       ]
     },
@@ -434,7 +434,7 @@
     }
   ],
   "footer": {
-    "ar": "ولاء وريد - Wrid Loyalty · نسخة سطح المكتب 1.0.0 · الدعم عبر واتساب: +966 55 690 0966",
-    "en": "ولاء وريد - Wrid Loyalty · Desktop 1.0.0 · WhatsApp support: +966 55 690 0966"
+    "ar": "ولاء وريد - Wrid Loyalty · نسخة سطح المكتب 1.0.1 · الدعم عبر واتساب: +966 55 690 0966",
+    "en": "ولاء وريد - Wrid Loyalty · Desktop 1.0.1 · WhatsApp support: +966 55 690 0966"
   }
 }

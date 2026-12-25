@@ -1,13 +1,13 @@
 {
   "app": "Wrid Loyalty Desktop",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "platform": "windows-x64",
   "min_os": "Windows 10 64-bit",
-  "file_name": "WridLoyalty-1.0.0-x64.msi",
-  "size_bytes": 53317632,
-  "sha256": "72c5b2b1807d3a3aafafdc68d7f59cd25aaf112e1ba1cf4c6e218426f0009f68",
-  "download_url": "https://github.com/3nady/wrid-loyalty-desktop-releases/releases/download/v1.0.0/WridLoyalty-1.0.0-x64.msi",
-  "release_page": "https://github.com/3nady/wrid-loyalty-desktop-releases/releases/tag/v1.0.0",
-  "silent_install": "msiexec /i WridLoyalty-1.0.0-x64.msi /qn",
-  "released_at": "2026-11-18"
+  "file_name": "WridLoyalty-1.0.1-x64.msi",
+  "size_bytes": 56737792,
+  "sha256": "1c347674334cf0ed33bf11dc24e1953d0cf200a3bdf0b9c6d71a871230315183",
+  "download_url": "https://github.com/3nady/wrid-loyalty-desktop-releases/releases/download/v1.0.1/WridLoyalty-1.0.1-x64.msi",
+  "release_page": "https://github.com/3nady/wrid-loyalty-desktop-releases/releases/tag/v1.0.1",
+  "silent_install": "msiexec /i WridLoyalty-1.0.1-x64.msi /qn",
+  "released_at": "2026-12-25"
 }
